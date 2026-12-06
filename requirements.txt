@@ -1,0 +1,6 @@
+# Install only if running local Python utilities or notebooks outside Databricks.
+# Databricks Runtime provides Spark and many common libraries.
+pandas
+numpy
+matplotlib
+seaborn

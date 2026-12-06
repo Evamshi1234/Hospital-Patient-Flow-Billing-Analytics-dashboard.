@@ -1,0 +1,12 @@
+-- Gold patient analytics
+-- TEMPLATE: Replace with the actual verified SQL query or table definition.
+--
+-- Document:
+-- - Output table name
+-- - Data grain (one row per what?)
+-- - Source Silver table(s)
+-- - Metric definitions and filters
+-- - Date/time logic
+-- - Reconciliation checks
+--
+-- Do not publish invented metrics or unverified column names.

@@ -1,0 +1,12 @@
+-- Silver layer table definitions and validation logic
+-- TEMPLATE: Replace with the actual project SQL.
+-- Document accepted/rejected record rules and the reason for each rule.
+
+-- Include only tables that exist in your implementation.
+-- Recommended documentation:
+-- 1. Input Bronze table
+-- 2. Output Silver table
+-- 3. Required fields and data type checks
+-- 4. Duplicate handling
+-- 5. Business-rule validation
+-- 6. Rejected-record handling
